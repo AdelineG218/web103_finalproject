@@ -4,7 +4,11 @@ Reference the Writing User Stories final project guide in the course portal for 
 
 ## Outline User Roles
 
-[👉🏾👉🏾👉🏾 Include at least at least 1, but no more than 3, user roles.]
+Student: a user who may only have to make some of their meals
+
+Parent: a user who must feed more than one person
+
+Individual: a user who lives on their own with no help with meal prep
 
 ## Draft User Stories
 

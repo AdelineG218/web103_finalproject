@@ -1,8 +1,8 @@
-# [your app name here]
+# PlateStack
 
 CodePath WEB103 Final Project
 
-Designed and developed by: [your names here]
+Designed and developed by: Adeline Greene and Salman Khan
 
 🔗 Link to deployed app:
 
@@ -10,39 +10,56 @@ Designed and developed by: [your names here]
 
 ### Description and Purpose
 
-[text goes here]
+This web app will help people build weekly meal plans from a recipe library.
 
 ### Inspiration
 
-[text goes here]
+It can be difficult for individuls to plan interesting meals for whole week, so a meal planning app can alleviate this daily stress, leaving more time and money for the things you really want to do.
 
 ## Tech Stack
 
-Frontend:
+Frontend: React
 
-Backend:
+Backend: Express and Render Postgres
 
 ## Features
 
-### [Name of Feature 1]
+### Create a Weekly Meal Plan
 
-[short description goes here]
-
-[gif goes here]
-
-### [Name of Feature 2]
-
-[short description goes here]
+Users can assign recipes to specific dates and meals
 
 [gif goes here]
 
-### [Name of Feature 3]
+### Browse Recipes Database
 
-[short description goes here]
+Users can browse a database of existing recipes and filteer results based on dietary preferences, cuisine, and time of day
 
 [gif goes here]
 
-### [ADDITIONAL FEATURES GO HERE - ADD ALL FEATURES HERE IN THE FORMAT ABOVE; you will check these off and add gifs as you complete them]
+### Create Recipes
+
+Users can upload their own recipes to the database
+
+[gif goes here]
+
+### Calendar Layout
+
+Users can view and edit existing meal plans from a calendar layout
+
+[gif goes here]
+
+### User Authentication
+
+Users can create accounts to save and view their personalized meal plans
+
+[gif goes here]
+
+### Smart Generated Meal Plans
+
+Users can generate custom meal plans based on their dietary preferences
+
+[gif goes here]
+
 
 ## Installation Instructions
 
